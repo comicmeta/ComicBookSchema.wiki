@@ -1,0 +1,15 @@
++ publisherName
++ imprintName
++ country
++ seriesTitle
++ seriesYear
++ volumeNumber
++ issueNumber
++ language
++ format
++ edition
++ printing
++ variance
++ condition
++ grade
++ certNumber
